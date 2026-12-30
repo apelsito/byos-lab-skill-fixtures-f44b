@@ -1,8 +1,12 @@
 {
   "scripts": {
-    "emit.py": {
+    "generate_python.py": {
       "env": "minimal",
       "arguments": {
+        "--input": {
+          "type": "input_path",
+          "required": true
+        },
         "--output": {
           "type": "output_path",
           "required": true
