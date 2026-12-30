@@ -3,6 +3,7 @@ name: f44b-pilot-python-six
 description: Transform fixed synthetic text and return an exact original for the F4.4B authorized offline pilot.
 license: MIT
 allowed-tools: list_skill_files read_skill_file run_skill_script save_output_file
+permissions: [file_read, file_write]
 run_as_batch: true
 ---
 
