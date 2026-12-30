@@ -14,51 +14,5 @@
     "result_sha256": "ca053457a4b53b4320383ddd491c9a42bbe1a06e29657499c5aaa28622e12c7b",
     "dependencies": null,
     "batch_enabled": true
-  },
-  "f44b-pilot-python-six": {
-    "script_rel_path": "scripts/generate_python.py",
-    "script_args": [
-      "--input",
-      "pilot-input.md",
-      "--output",
-      "result.txt"
-    ],
-    "stdout": "F44B_PYTHON_OK\n",
-    "result_file": "result.txt",
-    "result_utf8": "{\"dependency\":\"six\",\"text\":\"f44b python\",\"version\":\"1.17.0\"}\n",
-    "result_bytes": 61,
-    "result_sha256": "400f8a90a0072abfbf4648973495ffe9149fef6a278c08d27f3bfcc2b6af056a",
-    "dependencies": "six==1.17.0",
-    "batch_enabled": true
-  },
-  "f44b-pilot-node-number": {
-    "script_rel_path": "scripts/generate_number.cjs",
-    "script_args": [
-      "--input",
-      "pilot-input.md",
-      "--output",
-      "result.txt"
-    ],
-    "stdout": "F44B_NODE_OK\n",
-    "result_file": "result.txt",
-    "result_utf8": "{\"dependency\":\"is-number\",\"numeric\":true,\"text\":false}\n",
-    "result_bytes": 55,
-    "result_sha256": "e72e5af59e98748cfe73f2532c97c963e2db5ea15e3631ddf08049d576aae6a7",
-    "dependencies": "{\n  \"name\": \"f44b-pilot-node-number\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"license\": \"MIT\",\n  \"dependencies\": {\n    \"is-number\": \"7.0.0\"\n  }\n}",
-    "batch_enabled": true
-  },
-  "f44b-pilot-bash-text": {
-    "script_rel_path": "scripts/emit.sh",
-    "script_args": [
-      "--output",
-      "result.txt"
-    ],
-    "stdout": "F44B_BASH_OK\n",
-    "result_file": "result.txt",
-    "result_utf8": "F44B BASH LOCAL TEXT\n",
-    "result_bytes": 21,
-    "result_sha256": "e7ff5366f5398d4f9724d53b12dc16beb298fa064fafe87ee8c02d4f14fe3c4b",
-    "dependencies": null,
-    "batch_enabled": false
   }
 }
