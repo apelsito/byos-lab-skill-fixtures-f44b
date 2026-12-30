@@ -1,0 +1,9 @@
+{
+  "name": "f44b-pilot-node-number",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "is-number": "7.0.0"
+  }
+}
